@@ -1,0 +1,9 @@
+# Supplemental guardrails only; inspect every file before public upload.
+.env
+.env.*
+*.key
+*.pem
+/private/
+/restricted/
+/sealed/
+/raw/
